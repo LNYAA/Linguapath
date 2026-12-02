@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard admin - LinguaPath</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-base="" data-role="admin" data-page="admin-dashboard" data-nav="dashboard">
+  <header id="site-nav"></header>
+  <main class="container page">
+    <h1 class="h2">Ringkasan website</h1>
+    <section class="card-lp"><div id="admin-stats" class="stat-pair"></div></section>
+    <div class="row">
+      <div class="col-md-6"><section class="card-lp"><h2 class="h4">Pengguna</h2>
+        <table class="table"><thead><tr><th>Nama</th><th>Peran</th></tr></thead><tbody id="user-rows"></tbody></table>
+        <p class="small text-muted" style="margin:0">Kelola pengguna yang terdaftar di LinguaPath.</p></section></div>
+      <div class="col-md-6"><section class="card-lp"><h2 class="h4">Course</h2>
+        <table class="table"><thead><tr><th>Bahasa</th><th>Pengajar</th><th>Level</th><th>Sub-bab</th></tr></thead><tbody id="course-rows"></tbody></table></section></div>
+    </div>
+  </main>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <script src="data.js"></script>
+  <script src="common.js"></script>
+  <script src="admin.js"></script>
+<script src="chatbot.js"></script>
+</body>
+</html>

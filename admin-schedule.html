@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Manajemen Jadwal - LinguaPath</title>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap">
+<link rel="stylesheet" href="style.css"></head>
+<body data-base="" data-role="admin" data-page="admin-schedule" data-nav="schedule">
+<header id="site-nav"></header>
+<main class="container page">
+<div class="page-heading"><span class="eyebrow">Admin workspace</span><h1>Manajemen Jadwal Live Chat</h1><p>Atur waktu konsultasi, topik, kursus, dan pengajar yang tersedia bagi pengguna.</p></div>
+<section class="card-lp"><div class="card-title-row"><h2 class="h4">Tambah jadwal baru</h2><span class="pill">Schedule management</span></div><form id="add-schedule-form" class="row"><div class="col-sm-6 form-group"><label for="schedule-topic">Topik sesi</label><input class="form-control" id="schedule-topic" required placeholder="Contoh: Practice daily conversation"></div><div class="col-sm-6 form-group"><label for="schedule-course">Course</label><select class="form-control" id="schedule-course" required></select></div><div class="col-sm-4 form-group"><label for="schedule-teacher">Pengajar</label><select class="form-control" id="schedule-teacher" required></select></div><div class="col-sm-3 form-group"><label for="schedule-date">Tanggal</label><input class="form-control" type="date" id="schedule-date" required></div><div class="col-sm-2 form-group"><label for="schedule-time">Waktu</label><input class="form-control" type="time" id="schedule-time" required></div><div class="col-sm-3 form-group"><label for="schedule-capacity">Kapasitas</label><input class="form-control" type="number" id="schedule-capacity" min="1" max="50" value="8"></div><div class="col-sm-12"><button class="btn-lp" type="submit"><i class="bi bi-plus-lg"></i> Simpan jadwal</button></div></form></section>
+<section class="card-lp"><div class="card-title-row"><h2 class="h4">Jadwal yang tersedia</h2></div><div class="table-responsive"><table class="table"><thead><tr><th>Topik / Course</th><th>Pengajar</th><th>Tanggal</th><th>Waktu</th><th>Peserta</th><th>Aksi</th></tr></thead><tbody id="admin-schedule-list"></tbody></table></div></section>
+</main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+<script src="data.js"></script>
+<script src="common.js"></script>
+<script src="admin.js"></script>
+<script src="schedule.js"></script>
+<script src="chatbot.js"></script>
+</body></html>

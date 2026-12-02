@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LinguaPath - Explore the World, One Language at a Time</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-base="" data-role="public" data-page="landing">
+  <header>
+    <nav class="navbar lp-nav">
+      <div class="container">
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#nav-menu">
+            <span class="sr-only">Menu</span><span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+          </button>
+          <a class="navbar-brand" href="index.html"><img src="mark.png" alt=""><span>LinguaPath</span></a>
+        </div>
+        <div class="collapse navbar-collapse" id="nav-menu">
+          <ul class="nav navbar-nav">
+            <li class="active"><a href="index.html">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#support">Support</a></li>
+          </ul>
+          <ul class="nav navbar-nav navbar-right">
+            <li class="nav-start-wrap"><a class="btn-lp nav-start" href="login.html" data-start>Get Started <i class="bi bi-arrow-right"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div class="row">
+        <div class="col-md-6 hero-copy">
+          
+          <h1>Explore the world.<br><span class="accent">Learn</span> one word at a time.</h1>
+          <div class="hero-actions">
+            <a class="btn-lp" href="login.html" data-start>Get Started <i class="bi bi-arrow-right"></i></a>
+            <a class="btn-lp ghost" href="#courses">Explore Courses</a>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="hero-visual" aria-label="Preview dashboard LinguaPath">
+            <div class="hero-board">
+              <div class="hero-board-head"><strong>Your learning week</strong><span><i class="bi bi-fire"></i> 4 day streak</span></div>
+              <div class="hero-stats">
+                <div class="hero-stat"><strong>120</strong><small><i class="bi bi-lightning-charge-fill"></i> Total XP</small></div>
+                <div class="hero-stat"><strong>8/10</strong><small><i class="bi bi-bullseye"></i> Daily goal</small></div>
+              </div>
+              <div class="hero-course"><div class="hero-course-icon">Aa</div><div><strong>English · Beginner</strong><small>Continue: Greetings</small></div><div class="mini-progress"><span style="width:65%"></span></div></div>
+              <div class="hero-course"><div class="hero-course-icon" style="background:#fff0f3;color:#e35a7c">あ</div><div><strong>Japanese · Beginner</strong><small>Start your first lesson</small></div><div class="mini-progress"><span style="width:18%"></span></div></div>
+              <div class="hero-course"><div class="hero-course-icon" style="background:#fff5dc;color:#b67d0b">中</div><div><strong>Mandarin · Beginner</strong><small>Explore the basics</small></div><div class="mini-progress"><span style="width:0%"></span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses" class="section soft">
+      <div class="container">
+        <div class="section-heading"><h2>Pilih bahasa</h2></div>
+        <div class="row cards" id="landing-courses"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-heading"><h2>Fitur</h2></div>
+        <div class="row feature-grid">
+          <div class="col-sm-6 col-md-3"><div class="feature-card"><div class="feature-icon"><i class="bi bi-signpost-split-fill"></i></div><div><strong>Learning path</strong></div></div></div>
+          <div class="col-sm-6 col-md-3"><div class="feature-card"><div class="feature-icon"><i class="bi bi-headphones"></i></div><div><strong>Listen & practice</strong></div></div></div>
+          <div class="col-sm-6 col-md-3"><div class="feature-card"><div class="feature-icon"><i class="bi bi-lightning-charge-fill"></i></div><div><strong>Daily progress</strong></div></div></div>
+          <div class="col-sm-6 col-md-3"><div class="feature-card"><div class="feature-icon"><i class="bi bi-chat-dots-fill"></i></div><div><strong>Diskusi per topik</strong><p>Diskusikan setiap topik langsung pada materi.</p></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section video-section">
+      <div class="container">
+        <div class="video-frame">
+          <video controls preload="metadata" poster="video-poster.png" aria-label="Video demo LinguaPath">
+            <source src="linguapath-demo.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-cta">
+      <div class="container">
+        <div class="cta-panel">
+          <div><h2>Mulai belajar sekarang</h2></div>
+          <a href="login.html" class="btn-lp cta-button">Get Started <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="support" class="site-footer">
+    <div class="container">
+      <div class="row footer-main">
+        <div class="col-sm-6"><a class="footer-brand" href="index.html"><img src="mark.png" alt=""><span>LinguaPath</span></a></div>
+        <div class="col-sm-3"><strong>Explore</strong><a href="#courses">Courses</a><a href="#about">About us</a></div>
+        <div class="col-sm-3"><strong>Support</strong><a href="login.html">Bantuan</a></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="footer-year"></span> LinguaPath</span></div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <script src="data.js"></script>
+  <script src="common.js"></script>
+  <script src="landing.js"></script>
+<script src="chatbot.js"></script>
+</body>
+</html>

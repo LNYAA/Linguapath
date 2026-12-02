@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="id">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Manajemen Pengajar - LinguaPath</title>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap">
+<link rel="stylesheet" href="style.css"></head>
+<body data-base="" data-role="admin" data-page="admin-teachers" data-nav="teachers">
+<header id="site-nav"></header>
+<main class="container page">
+<div class="page-heading"><span class="eyebrow">Admin workspace</span><h1>Manajemen Pengajar</h1><p>Kelola profil pengajar yang ditampilkan pada kursus dan jadwal live chat. Pengajar merupakan profil pengelola materi, bukan role login terpisah.</p></div>
+<section class="card-lp"><div class="card-title-row"><h2 class="h4">Tambah profil pengajar</h2><span class="pill">Teacher directory</span></div><form id="add-teacher-form" class="row"><div class="col-sm-5 form-group"><label for="teacher-name">Nama pengajar</label><input class="form-control" id="teacher-name" required placeholder="Nama lengkap"></div><div class="col-sm-5 form-group"><label for="teacher-email">Email (opsional)</label><input class="form-control" id="teacher-email" type="email" placeholder="pengajar@email.com"></div><div class="col-sm-2 form-group"><label>&nbsp;</label><button type="submit" class="btn-lp" style="width:100%">Tambah</button></div></form></section>
+<section class="card-lp"><div class="card-title-row"><h2 class="h4">Daftar pengajar</h2></div><div class="table-responsive"><table class="table"><thead><tr><th>Nama</th><th>Email</th><th>Kursus diampu</th><th>Aksi</th></tr></thead><tbody id="teacher-list"></tbody></table></div></section>
+</main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+<script src="data.js"></script>
+<script src="common.js"></script>
+<script src="admin.js"></script>
+<script src="chatbot.js"></script>
+</body></html>
